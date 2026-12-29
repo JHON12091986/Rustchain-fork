@@ -28,7 +28,7 @@ base64 = "0.22"
 
 # CLI
 clap = { version = "4.4", features = ["derive", "env"] }
-rpassword = "7.3"
+rpassword = "8.0"
 
 # Async runtime
 tokio = { version = "1.35", features = ["full"] }
